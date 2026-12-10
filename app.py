@@ -15,7 +15,7 @@ from transformers import pipeline
 # Module-level constants
 PATCH_VERSION = "Patch v1.0"
 STUDENT_ID = "21216793"
-HF_MODEL_REPO = "YOUR_HF_USERNAME/isom5160-web-attack-detector"  # Replace with your HF Hub repo ID
+HF_MODEL_REPO = "szelung-hk/isom5160-web-attack-detector"  # Replace with your HF Hub repo ID
 MAX_INPUT_CHARS = 1024
 MAX_TOKEN_LENGTH = 256
 DISCLAIMER_TEXT = (
