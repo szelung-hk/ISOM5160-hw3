@@ -12,7 +12,7 @@ from huggingface_hub import HfApi
 
 # Module-level constants
 PATCH_VERSION = "Patch v1.0"
-REPO_ID = "YOUR_HF_USERNAME/isom5160-web-attack-detector"
+REPO_ID = "szelung-hk/isom5160-web-attack-detector"
 MODEL_FOLDER = "./models/roberta/best_model"  # or ./models/distilbert/best_model
 
 
